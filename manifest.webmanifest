@@ -1,0 +1,17 @@
+{
+  "name": "AGY 额度重置倒计时",
+  "short_name": "AGY 重置",
+  "description": "多账号 Antigravity 每周固定重置倒计时与日历提醒工具",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
